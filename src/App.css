@@ -1,0 +1,383 @@
+/* === Reset & Base === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #f5f5f5;
+  color: #222;
+}
+
+.app {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px 40px;
+}
+
+/* === Header === */
+.header {
+  background: linear-gradient(135deg, #c0392b, #e74c3c);
+  color: #fff;
+  text-align: center;
+  padding: 18px 20px 14px;
+  border-radius: 0 0 12px 12px;
+  margin-bottom: 24px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.header h1 {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.header-sub {
+  font-size: 13px;
+  opacity: 0.9;
+  margin-top: 4px;
+}
+
+/* === Top Section (Grid + Params) === */
+.top-section {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.left-panel {
+  flex: 0 0 420px;
+}
+
+.right-panel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* === Machine Selector === */
+.machine-selector {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.machine-selector label {
+  font-weight: 600;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.machine-selector select {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  background: #fff;
+}
+
+/* === Data Grid === */
+.data-grid-container {
+  max-height: 400px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+}
+
+.data-grid {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.data-grid thead {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.data-grid th {
+  background: #34495e;
+  color: #fff;
+  padding: 8px 6px;
+  text-align: center;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.data-grid td {
+  padding: 1px;
+  border-bottom: 1px solid #eee;
+}
+
+.data-grid .row-num {
+  width: 32px;
+  text-align: center;
+  color: #999;
+  font-size: 11px;
+  background: #fafafa;
+}
+
+.data-grid input {
+  width: 100%;
+  border: none;
+  padding: 5px 6px;
+  font-size: 13px;
+  text-align: right;
+  background: transparent;
+  outline: none;
+}
+
+.data-grid input:focus {
+  background: #eef5ff;
+}
+
+.data-grid tr:hover td {
+  background: #f8f9fa;
+}
+
+/* === Parameter Inputs === */
+.parameter-inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+}
+
+.param-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.param-row label {
+  flex: 0 0 200px;
+  font-size: 14px;
+  font-weight: 500;
+  text-align: right;
+}
+
+.param-row input {
+  flex: 1;
+  max-width: 200px;
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.param-row input:focus {
+  border-color: #3498db;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(52,152,219,0.2);
+}
+
+/* === Calc Button === */
+.calc-button {
+  align-self: center;
+  padding: 12px 48px;
+  background: linear-gradient(135deg, #27ae60, #2ecc71);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.1s, box-shadow 0.1s;
+  box-shadow: 0 2px 6px rgba(39,174,96,0.3);
+}
+
+.calc-button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(39,174,96,0.4);
+}
+
+.calc-button:active {
+  transform: translateY(0);
+}
+
+/* === Error === */
+.error-msg {
+  background: #fdecea;
+  color: #c0392b;
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  border: 1px solid #f5c6cb;
+}
+
+/* === Results Panel === */
+.results-panel {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+}
+
+.results-panel h3 {
+  font-size: 16px;
+  color: #2c3e50;
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #3498db;
+}
+
+.results-empty p {
+  color: #999;
+  font-style: italic;
+  font-size: 14px;
+}
+
+.results-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.result-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.result-label {
+  font-weight: 600;
+  font-size: 14px;
+  color: #555;
+  min-width: 80px;
+}
+
+.result-value {
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 14px;
+  color: #2c3e50;
+  min-width: 140px;
+  padding: 4px 8px;
+  background: #f8f9fa;
+  border-radius: 4px;
+}
+
+/* === Bottom Section (Graphs) === */
+.bottom-section {
+  margin-top: 8px;
+}
+
+/* === Graph Controls === */
+.graph-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.graph-btn {
+  padding: 10px 20px;
+  border: 2px solid #3498db;
+  background: #fff;
+  color: #3498db;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.graph-btn:hover:not(:disabled) {
+  background: #3498db;
+  color: #fff;
+}
+
+.graph-btn.active {
+  background: #2980b9;
+  color: #fff;
+  border-color: #2980b9;
+}
+
+.graph-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* === Graph Panel === */
+.graph-panel {
+  background: #fff;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  padding: 16px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+  min-height: 200px;
+}
+
+.graph-empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.graph-empty p {
+  color: #999;
+  font-style: italic;
+}
+
+.chart-wrapper {
+  height: 500px;
+  position: relative;
+}
+
+/* === Footer === */
+.footer {
+  text-align: center;
+  padding: 20px;
+  color: #999;
+  font-size: 12px;
+  margin-top: 32px;
+}
+
+/* === Responsive === */
+@media (max-width: 900px) {
+  .top-section {
+    flex-direction: column;
+  }
+
+  .left-panel {
+    flex: none;
+    width: 100%;
+  }
+
+  .param-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .param-row label {
+    flex: none;
+    text-align: left;
+  }
+
+  .param-row input {
+    max-width: none;
+  }
+
+  .result-row {
+    flex-wrap: wrap;
+  }
+
+  .chart-wrapper {
+    height: 350px;
+  }
+}
